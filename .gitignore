@@ -1,0 +1,29 @@
+# Secrets and environment variables
+.env
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python cache & build artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# LangGraph local runtime state
+.langgraph_api/
+
+# Backup & scratch files (matches your *BKP.py and *_old.py files)
+*BKP*
+*_old.py
+*.bak
+*.tmp
+
+# Editor & OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

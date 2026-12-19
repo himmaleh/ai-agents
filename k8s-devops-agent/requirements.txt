@@ -1,0 +1,10 @@
+langgraph
+tavily-python
+langchain
+langchain-core
+langchain-ollama
+langchain-tavily
+kubernetes
+python-dotenv
+langgraph-cli[inmem]
+pyyaml

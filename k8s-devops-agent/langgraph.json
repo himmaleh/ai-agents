@@ -1,0 +1,7 @@
+{
+  "dependencies": ["."],
+  "graphs": { "k8s_agent": "./graph.py:graph" },
+  "k8s_react": "./agent_core.py:graph",
+  "k8s_lats": "./lats_graph.py:graph",
+  "env": ".env"
+}
